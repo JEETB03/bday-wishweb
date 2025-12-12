@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom fonts if needed */
+@layer base {
+  body {
+    @apply antialiased text-gray-900;
+  }
+}
